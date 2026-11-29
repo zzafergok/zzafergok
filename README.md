@@ -47,19 +47,6 @@
 | **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-111827?style=flat-square&logo=nodedotjs&logoColor=10B981) ![Fastify](https://img.shields.io/badge/Fastify-111827?style=flat-square&logo=fastify&logoColor=white) ![Go](https://img.shields.io/badge/Go-111827?style=flat-square&logo=go&logoColor=00ADD8) ![FastAPI](https://img.shields.io/badge/Python_FastAPI-111827?style=flat-square&logo=fastapi&logoColor=10B981) ![Rust](https://img.shields.io/badge/Rust_Axum-111827?style=flat-square&logo=rust&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=flat-square&logo=postgresql&logoColor=38BDF8) ![Prisma](https://img.shields.io/badge/Prisma_%26_Drizzle-111827?style=flat-square&logo=prisma&logoColor=white) |
 | **Infra & DX** | ![Firebase](https://img.shields.io/badge/Firebase-111827?style=flat-square&logo=firebase&logoColor=F59E0B) ![Docker](https://img.shields.io/badge/Docker-111827?style=flat-square&logo=docker&logoColor=38BDF8) ![Turborepo](https://img.shields.io/badge/Turborepo-111827?style=flat-square&logo=turborepo&logoColor=EF4444) ![pnpm](https://img.shields.io/badge/pnpm-111827?style=flat-square&logo=pnpm&logoColor=F59E0B) ![Zod](https://img.shields.io/badge/Zod-111827?style=flat-square&logo=zod&logoColor=38BDF8) ![Git](https://img.shields.io/badge/Git-111827?style=flat-square&logo=git&logoColor=F05032) |
 
----
-
-## `03 //` Featured Projects
-
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**`create-tulpar`**](https://github.com/zzafergok/create-tulpar) | Polyglot CLI scaffolder wiring standalone or full-stack workspaces across 10 templates ([Node](https://github.com/zzafergok/tulpar-bn), [Go](https://github.com/zzafergok/tulpar-bg), [Python](https://github.com/zzafergok/tulpar-bp), [Rust](https://github.com/zzafergok/tulpar-br), [Next.js BFF](https://github.com/zzafergok/tulpar-fb)/[Firebase](https://github.com/zzafergok/tulpar-ff), [Flutter](https://github.com/zzafergok/tulpar-mfb)/[Firebase](https://github.com/zzafergok/tulpar-mff), [Expo](https://github.com/zzafergok/tulpar-mrb)/[Firebase](https://github.com/zzafergok/tulpar-mrf)) | `CLI` · `Full-Stack` |
-| [**`bench`**](https://github.com/zzafergok/bench) | 100% local privacy toolkit: Ghostscript PDF compression & metadata stripping, Doc-to-Markdown/LLM conversion, AES-256-GCM vault | `TypeScript` · `pnpm` |
-| [**`algopit`**](https://github.com/zzafergok/algopit) | Interactive algorithm & data structure playground covering 46 algorithms across 14 categories with JS/Python/Java code | `Next.js` · `Framer Motion` |
-| [**`seyri-cihan`**](https://github.com/zzafergok/seyri-cihan) | Interactive 3D Turkish history atlas (552–1923) with Natural Earth 1:50m geometry, timeline & zero external APIs | `Next.js` · `3D Globe` |
-| [**`arf`**](https://github.com/zzafergok/arf) | Gross-to-net salary, severance, and notice pay calculator compliant with Turkish labor law & tax brackets | `Next.js 16` · `React 19` |
-| [**`skills`**](https://github.com/zzafergok/skills) | Modular library of 100+ specialized AI agent `SKILL.md` blueprints across 11 engineering & product domains | `AI Agents` · `LLM` |
-
 <details>
 <summary><b>Private Labs — Active Product & R&D Areas</b></summary>
 
@@ -72,7 +59,7 @@
 
 ---
 
-## `04 //` Telemetry
+## `03 //` Telemetry
 
 <div align="center">
 
